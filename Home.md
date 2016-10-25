@@ -98,7 +98,7 @@ test/
 * **Proponent**: Proposes the talk
 * **Administrator**: Approves the talk
 * **Employee**: Sorts the rooms (but doesn't take part in the system)
-* **Palestrante**: Hosts the talk (but doesn't take part in the system)
+* **Speaker**: Hosts the talk (but doesn't take part in the system)
 * **Attendee**: Registers in the avaiable talks (and Coffee Break/Lanche)
 * **Moderator**: Moderates the talks
 

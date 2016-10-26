@@ -143,13 +143,13 @@ And also, we've heard cool stuff about this language!
 #### [4. I, as a system administrator, want to be able to reject a talk, so that the proponent edits it.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT4.md)
 #### [5. I, as a proponent, want to be able to edit a talk, in order to complete the talk.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT5.md)
 #### [6. I, as system administrator, want to be able to edit a talk, in order to complete it.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT6.md)
-#### 7. I, as an employee, want to be able to choose the room for the talk, in order to complete the talk.
-#### 8. I, as system administrator, want to be able to accept a talk, in order to publish it.
-#### 9. I, as a user, want to be able to register in a talk, in order to attend it.
-#### 10. I, as attendee, want to be able to re-register in a talk, in order to replace information.
-#### 11. I, as a user, want to be able to search for available talks.
-#### 12. I, as a user, want to be able to search for previous talks.
-#### 13. I, as an attendee, want to be able to delete my registration in the talk.
-#### 14. I, as an attendee, want to be able to choose to receive (or not) notifications.
-#### 15. I, as an attendee, want to be able to leave feedback (reviews).
-#### 16. I, as a user, want to be able to see the other feedback (reviews).
+#### [7. I, as an employee, want to be able to choose the room for the talk, in order to complete the talk.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT7.md)
+#### [8. I, as system administrator, want to be able to accept a talk, in order to publish it.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT8.md)
+#### [9. I, as a user, want to be able to register in a talk, in order to attend it.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT9-10-14.md)
+#### [10. I, as attendee, want to be able to re-register in a talk, in order to replace information.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT9-10-14.md)
+#### [11. I, as a user, want to be able to search for available talks.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT11.md)
+#### [12. I, as a user, want to be able to search for previous talks.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT12.md)
+#### [13. I, as an attendee, want to be able to delete my registration in the talk.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT13.md)
+#### [14. I, as an attendee, want to be able to choose to receive (or not) notifications.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT9-10-14.md)
+#### [15. I, as an attendee, want to be able to leave feedback (reviews).](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT15.md)
+#### [16. I, as a user, want to be able to see the other feedback (reviews).](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT16.md)

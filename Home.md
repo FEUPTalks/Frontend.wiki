@@ -61,6 +61,10 @@ $ git branch -d myfeature
 Deleted branch myfeature (was 05e9557).
 
 $ git push origin develop
+
+$ git push origin --delete feat/design
+/* This will update github with saying the feature branch was deleted */
+
 ```
 
 As for release branch, we will later use that for Jenkins purpose.

@@ -45,6 +45,8 @@ $ git checkout -b myfeature develop
 Switched to a new branch "myfeature"
 ```
 
+> Replace `myfeature` with your branch name, ex: feat/register
+
 #### 2. When finished developing the feature, ***merge back*** to develop.
 
 > The --no-ff flag causes the merge to always create a new commit object, even if the merge could be performed with a fast-forward. This avoids losing information about the historical existence of a feature branch and groups together all commits that together added the feature.
@@ -62,10 +64,12 @@ Deleted branch myfeature (was 05e9557).
 
 $ git push origin develop
 
-$ git push origin --delete feat/design
+$ git push origin --delete myfeature
 /* This will update github with saying the feature branch was deleted */
 
 ```
+
+> Replace `myfeature` with your branch name, ex: feat/register
 
 As for release branch, we will later use that for Jenkins purpose.
 

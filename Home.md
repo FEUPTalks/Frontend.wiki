@@ -123,25 +123,7 @@ test/
  * Users access a link that activates an API request and confirms a request in cache. The link will have to expire eventually.
 
 ## States
-```
-Request - (Accept: **AD**) -> Awaiting Resources - (Room: **EMP**) -> Sharing: **AD** - (Sharing - Create Page, Notify) -> Talk -> Archives
-       - (Reject) -> Notification with reason
-
-In the resources stage, the Proponent, Administrator and Employee should change the request.
-```
-
-## Techs
-
-#### Angular 2
-
-Angular turns your templates into code that's highly optimized for today's JavaScript virtual machines giving you all the benefits of hand-written code with the productivity of a framework.
-Serve the first view of your application on node.js, .NET, PHP and other servers for near-instant rendering in just HTML and CSS. Also paves the way for sites that optimize for SEO.
-We like dynamic content, so we choosed this!
-
-#### Go
-
-Go and C# both have asynchronous operation built into the language at a low level, making it easy for large groups of people to write asynchronous code. The MongoDB Go driver is probably the best MongoDB driver in existence, and complex interaction with MongoDB is core to Parse. Goroutines were much more lightweight than threads. And frankly we were most excited about writing Go code. We thought it would be a lot easier to recruit great engineers to write Go code than any of the other solid async languages.
-And also, we've heard cool stuff about this language!
+![state-machine](http://image.prntscr.com/image/25a6318d03384d81a4daa796d0c9b3b0.png)
 
 ## User Stories
 

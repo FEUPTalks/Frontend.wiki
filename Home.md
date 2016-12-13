@@ -4,7 +4,9 @@
 This project was made under Software Engineering Course. We aim to help organizing and managing events.
 Our system includes a website for event overview and submit. An admin dashboard is later used to control and approve such events.
 
-## Installation
+## Setting up the Project
+
+### Installation
 
 #### 1. Clone the project
 ```
@@ -28,7 +30,7 @@ $ npm start
 
 Code changes are automatically updated.  Process can be stoped using CTRL+C.
 
-## Start Coding
+### Start Coding
 
 If you want to start developing, first create a new branch:
 ```

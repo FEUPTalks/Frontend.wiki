@@ -201,7 +201,7 @@ test/
   1. [ I, as a proponent, want to be able to edit a talk, in order to complete the talk.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT5.md)
 2. [ I, as a system administrator, want to be able to reject a talk proposition.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT2.md)
 3. [ I, as a system administrator, want to able to accept a talk proposition.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT3.md)
-  1. [ I, as a system administrator, want to be able to sent a talk back to proponent for editing, in order to complete the talk.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT4.md)
+  1. [ I, as a system administrator, want to be able to sent a notification to proponent for edit the talk, in order to complete the talk.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT4.md)
   2. [ I, as system administrator, want to be able to edit a talk, in order to complete it.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT6.md)
 4. [ I, as system administrator, want to be able to publish a talk.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT8.md)
 5. [ I, as an employee, want to be able to choose the room for the talk, in order to complete the talk.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT7.md)<br/>

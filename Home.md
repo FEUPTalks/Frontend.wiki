@@ -212,5 +212,4 @@ test/
 10. [ I, as a user, want to be able to register in a talk, in order to attend it.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT9-10-14.md)
 11. [ I, as attendee, want to be able to re-register in a talk, in order to replace information.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT9-10-14.md)
 12. [ I, as an attendee, want to be able to delete my registration in the talk.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT13.md)
-13. [ I, as an attendee, want to be able to choose to receive (or not) notifications.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT9-10-14.md)
-14. [ I, as an attendee, want to be able to leave feedback (reviews).](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT15.md)
+13. [ I, as an attendee, want to be able to leave feedback (reviews).](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT15.md)

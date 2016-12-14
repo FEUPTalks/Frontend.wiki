@@ -205,7 +205,7 @@ test/
   2. [ I, as system administrator, want to be able to edit a talk, in order to complete it.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT6.md)
 4. [ I, as system administrator, want to be able to publish a talk.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT8.md)
 5. [ I, as an employee, want to be able to choose the room for the talk, in order to complete the talk.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT7.md)<br/>
-6. [ I, as employee, want to be able to manage the coffee-break section.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT17.md)
+6. [ I, as employee, want to be able to manage the coffee-break session.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT18.md)
 7. [ I, as a user, want to be able to see the other feedback (reviews).](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT16.md)
 8. [ I, as a user, want to be able to search for available talks.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT11.md)
 9. [ I, as a user, want to be able to sea the history of the talks.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT12.md)

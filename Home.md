@@ -195,7 +195,10 @@ test/
 ### 3.3. States
 ![state-machine](http://image.prntscr.com/image/25a6318d03384d81a4daa796d0c9b3b0.png)
 
-### 3.4. User Stories
+### 3.4. Package Diagram
+![state-machine]()
+
+### 3.5. User Stories
 
 1. [I, as a proponent, want to be able to submit a talk proposition.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT1.md)
   1. [ I, as a proponent, want to be able to edit a talk, in order to complete the talk.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT5.md)

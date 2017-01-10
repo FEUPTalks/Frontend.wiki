@@ -202,7 +202,6 @@ As for release branch, we will later use that for Jenkins purpose.
 <img src="https://github.com/FEUPTalks/Frontend/blob/master/prototype/imagens/Backend Package Diagram.png" alt="Drawing" width="580px"/><br/>
 
 ### 3.6 Class Diagram
-### 3.4. Frontend Package Diagram
 <img src="https://github.com/FEUPTalks/Frontend/blob/master/prototype/imagens/Class Diagram.png" alt="Drawing" width="580px"/><br/>
 
 ### 3.7. User Stories

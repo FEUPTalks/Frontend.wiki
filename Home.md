@@ -76,17 +76,21 @@ GitFlow is a branching model for Git, created by Vincent Driessen. It is very we
 
 ### 2.1. Installation
 
-#### 2.1.1. Clone the project
+#### 2.1.1. Frontend
+
+##### Clone the project
+
 ```
-$ git clone https://github.com/RAyres23/LESTeamB.git
+$ git clone https://github.com/FEUPTalks/Frontend.git
 ```
 
-#### 2.1.2. Go to the project folder
+##### Go to the project folder
+
 ```
-$ cd LESTeamB
+$ cd Frontend
 ```
 
-#### 2.1.3. Install npm packages
+##### Install npm packages
 
 ```
 $ npm install
@@ -97,6 +101,27 @@ $ npm start
 > `npm run typings -- install`
 
 Code changes are automatically updated.  Process can be stoped using CTRL+C.
+
+#### 2.1.2. Backend
+
+##### Clone the project
+
+```
+$ git clone https://github.com/FEUPTalks/Backend.git
+```
+
+##### Go to the project folder
+
+```
+$ cd Backend
+```
+
+##### Install dependencies
+
+```
+$ go get
+$ go install
+```
 
 ### 2.2. Start Coding
 

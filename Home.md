@@ -35,7 +35,9 @@ The technologies chosen to develop this product are:
 <p>Angular turns your templates into code that's highly optimized for today's JavaScript virtual machines giving you all the benefits of hand-written code with the productivity of a framework. Serve the first view of your application on node.js, .NET, PHP and other servers for near-instant rendering in just HTML and CSS. Also paves the way for sites that optimize for SEO. We like dynamic content, so we chose this!</p>
 
 <strong>Go</strong>
-<p>Go and C# both have asynchronous operation built into the language at a low level, making it easy for large groups of people to write asynchronous code. The MongoDB Go driver is probably the best MongoDB driver in existence, and complex interaction with MongoDB is core to Parse. Goroutines were much more lightweight than threads. And frankly we were most excited about writing Go code. We thought it would be a lot easier to recruit great engineers to write Go code than any of the other solid async languages. And also, we've heard cool stuff about this language!</p>
+<p>The Go programming language is an open source project to make programmers more productive.
+
+Go is expressive, concise, clean, and efficient. Its concurrency mechanisms make it easy to write programs that get the most out of multicore and networked machines, while its novel type system enables flexible and modular program construction. Go compiles quickly to machine code yet has the convenience of garbage collection and the power of run-time reflection. It's a fast, statically typed, compiled language that feels like a dynamically typed, interpreted language.</p>
 
 <strong>Jenkins</strong>
 <p>Jenkins is an award-winning, cross-platform, continuous integration and continuous delivery application that increases our productivity. Using Jenkins to build and test our software projects continuously will make it easier for us as developers to integrate changes to our project. It also allows us to continuously deliver our software by providing powerful ways to define our build pipelines and integrating with a large number of testing and deployment technologies.</p>

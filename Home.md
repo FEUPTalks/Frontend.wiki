@@ -168,33 +168,7 @@ $ git push origin --delete myfeature
 
 As for release branch, we will later use that for Jenkins purpose.
 
-### 2.3. Folder Structure
 
-```
-app/
------ components/
----------- home/
---------------- home.component.ts
---------------- home.component.html
----------- other/
---------------- other.component.ts
---------------- other.component.html (optional)
------ assets/
----------- js/
---------------- bootstrap.js
---------------- jquery.js
----------- styles/
---------------- bootstrap.css
---------------- jquery.css
------ shared/
----------- sidebar
---------------- sidebar.component.ts
---------------- sidebar.component.html
------ main.ts
------ app.component.ts
-test/
------ something
-```
 ## 3. Product Specification, Requirement Eliciting and User Stories
 
 ### 3.1. Actors
@@ -203,7 +177,7 @@ test/
 * **Administrator**: Approves the talk
 * **Employee**: Sorts the rooms (but doesn't take part in the system)
 * **Speaker**: Hosts the talk (but doesn't take part in the system)
-* **Attendee**: Registers in the avaiable talks (and Coffee Break/Lanche)
+* **Attendee**: Registers in the avaiable talks (and Coffee Break)
 * **Moderator**: Moderates the talks
 
 ### 3.2. Requirements
@@ -221,10 +195,17 @@ test/
 ### 3.3. States
 ![state-machine](http://image.prntscr.com/image/25a6318d03384d81a4daa796d0c9b3b0.png)
 
-### 3.4. Package Diagram
+### 3.4. Frontend Package Diagram
 <img src="https://github.com/FEUPTalks/Frontend/blob/master/prototype/imagens/Packge_Diagram.png" alt="Drawing" width="580px"/><br/>
 
-### 3.5. User Stories
+### 3.5. Backend Package Diagram
+<img src="https://github.com/FEUPTalks/Frontend/blob/master/prototype/imagens/Backend_Package_Diagram.png" alt="Drawing" width="580px"/><br/>
+
+### 3.6 Class Diagram
+### 3.4. Frontend Package Diagram
+<img src="https://github.com/FEUPTalks/Frontend/blob/master/prototype/imagens/Class Diagram.png" alt="Drawing" width="580px"/><br/>
+
+### 3.7. User Stories
 
 1. [I, as a proponent, want to be able to submit a talk proposition.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT1.md)
   1. [ I, as a proponent, want to be able to edit a talk, in order to complete the talk.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT5.md)

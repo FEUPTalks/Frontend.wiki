@@ -5,3 +5,4 @@
 * [Requirements](https://github.com/FEUPTalks/Frontend/wiki#requirements)
 * [States](https://github.com/FEUPTalks/Frontend/wiki#states)
 * [User Stories](https://github.com/FEUPTalks/Frontend/wiki#user-stories)
+* [Documentation](https://github.com/FEUPTalks/Frontend/wiki/Documentation)

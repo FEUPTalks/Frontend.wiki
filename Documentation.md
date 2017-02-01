@@ -66,7 +66,7 @@ In this page, you can manage the room for the talks and additional needs (eg cof
 
 ![](http://image.prntscr.com/image/62fa698badcd4c86a42f22f60ae9ddb0.png)
 
-> *TIP*: You can change both fields without having to click the button (going to the next state). Just write in the fields, and click anywhere out of the input.
+> **TIP**: You can change both fields without having to click the button (going to the next state). Just write in the fields, and click anywhere out of the input.
 
 ## 7. (Page) Waiting
 

@@ -1,4 +1,4 @@
-## 1. (Action) Where to use it?
+# Where to use it?
 
 FEUPTalks is deployed at http://les16b.fe.up.pt which can be accessed using the Faculty private VPN.
 

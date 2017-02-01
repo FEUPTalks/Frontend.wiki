@@ -1,5 +1,3 @@
-# Where to use it?
-
 FEUPTalks is deployed at http://les16b.fe.up.pt which can be accessed using the Faculty private VPN.
 
 ## 2. (Action) Proposing a new talk

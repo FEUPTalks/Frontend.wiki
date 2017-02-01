@@ -76,7 +76,7 @@ This page allows you to send a talk to the main website (live state). When click
 
 In this page, all the talks displayed can also be seen by visitors.
 
-## 9. (Page) Archives
+## 8. (Page) Archives
 
 Archives belong to the tasks expired or ended. The backend system considers a talk expired (not shown in the main page) when 24 hours have passed from the event date.
 

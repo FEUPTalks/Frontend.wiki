@@ -1,8 +1,6 @@
-## 2. Setting up the Project
+## Installation
 
-### 2.1. Installation
-
-#### 2.1.1. Frontend
+### Frontend
 
 ##### Clone the project
 
@@ -28,7 +26,7 @@ $ npm start
 
 Code changes are automatically updated.  Process can be stoped using CTRL+C.
 
-#### 2.1.2. Backend
+### Backend
 
 ##### Clone the project
 
@@ -49,7 +47,7 @@ $ go get
 $ go install
 ```
 
-### 2.2. Start Coding
+## Start Coding
 
 If you want to start developing, first create a new branch:
 ```
@@ -59,7 +57,7 @@ Must merge back into:
 develop
 ```
 
-#### 2.2.1. Always use develop branch to start branching off. Branching names convention must follow: `develop/name`
+#### Always use develop branch to start branching off. Branching names convention must follow: `develop/name`
 
 ```
 $ git checkout -b myfeature develop
@@ -68,7 +66,7 @@ Switched to a new branch "myfeature"
 
 > Replace `myfeature` with your branch name, ex: feat/register
 
-#### 2.2.2. When finished developing the feature, ***merge back*** to develop.
+#### When finished developing the feature, ***merge back*** to develop.
 
 > The --no-ff flag causes the merge to always create a new commit object, even if the merge could be performed with a fast-forward. This avoids losing information about the historical existence of a feature branch and groups together all commits that together added the feature.
 

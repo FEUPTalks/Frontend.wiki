@@ -1,8 +1,7 @@
 * [Product vision](https://github.com/FEUPTalks/Frontend/wiki#product-vision)
 * [Technologies](https://github.com/FEUPTalks/Frontend/wiki/Technologies)
 * [Set up](https://github.com/FEUPTalks/Frontend/wiki/Setting-up-the-Project)
- * [Installation](https://github.com/FEUPTalks/Frontend/wiki/Setting-up-the-Project#installation
- * [Start Coding](https://github.com/FEUPTalks/Frontend/wiki/Setting-up-the-Project#start-coding)
+ * [Installation](https://github.com/FEUPTalks/Frontend/wiki/Setting-up-the-Project#installation)
 * [Product specification](https://github.com/FEUPTalks/Frontend/wiki/Product-Specification)
  * [User Stories](https://github.com/FEUPTalks/Frontend/wiki/Product-Specification#user-stories)
 * [Diagrams](https://github.com/FEUPTalks/Frontend/wiki/Diagrams)

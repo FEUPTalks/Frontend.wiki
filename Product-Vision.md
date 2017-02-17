@@ -5,20 +5,7 @@ This project was made under Software Engineering Course. We aim to help organizi
 
 ## 1. Product Vision
 
-### 1.1. Motivation
-
-Conferences, meetings and other talks are all about people and for people. People getting together, talking, sharing and learning from each other. The best meetings are those where we leave feeling motivated, uplifted, inspired, educated and connected.
-Behind every meeting is an event organizer working hard to bring many tasks to completion simultaneously. Event organizers are excellent multi-taskers and our function is to make their job easier with a system that will support them, as well as all the attendees.
-
-### 1.2. Target customers and users
-
-This system is designed for users responsible for organization and management of talks, meetings and other educational events.
-
-### 1.3. Needs
-
-"FEUP Talks" is an integrated package for event planning. Now you don't have to do things ''the hard way'': responding to emails, transferring data to spreadsheets, sending out receipts and chasing the ''techniques'' for help. There is no danger of information ‘slipping between the cracks’ which means less mistakes and a better experience for everyone. Our system solves the problems that organizers always face managing such events.
-
-### 1.4. Product
+### 1.1. Product Description
 
 "FEUP Talks" is a system that helps organizing and managing events. It includes a website for event overview and submits. An admin dashboard is later used to control and approve such events. The system supports various functionalities, such as:
 -	Register the talk through a form;
@@ -26,6 +13,19 @@ This system is designed for users responsible for organization and management of
 -	Allow attendees register for a talk and other events (e.g., coffee breaks);
 -	Validate registrations, limit the number of sign ups for the events;
 -	Send notifications through a mail list.
+
+### 1.2. Motivation
+
+Conferences, meetings and other talks are all about people and for people. People getting together, talking, sharing and learning from each other. The best meetings are those where we leave feeling motivated, uplifted, inspired, educated and connected.
+Behind every meeting is an event organizer working hard to bring many tasks to completion simultaneously. Event organizers are excellent multi-taskers and our function is to make their job easier with a system that will support them, as well as all the attendees.
+
+### 1.3. Target customers and users
+
+This system is designed for users responsible for organization and management of talks, meetings and other educational events.
+
+### 1.4. Additional Needs
+
+"FEUP Talks" is an integrated package for event planning. Now you don't have to do things ''the hard way'': responding to emails, transferring data to spreadsheets, sending out receipts and chasing the ''techniques'' for help. There is no danger of information ‘slipping between the cracks’ which means less mistakes and a better experience for everyone. Our system solves the problems that organizers always face managing such events.
 
 ### 1.5. Technology
 

@@ -1,6 +1,6 @@
 ## Installation
 
-### Frontend
+### Frontend ([Link](https://github.com/FEUPTalks/Frontend))
 
 ##### Clone the project
 
@@ -26,7 +26,7 @@ $ npm start
 
 Code changes are automatically updated.  Process can be stoped using CTRL+C.
 
-### Backend
+### Backend ([Link](https://github.com/FEUPTalks/Backend))
 
 ##### Clone the project
 

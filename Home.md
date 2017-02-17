@@ -3,6 +3,7 @@
 <img align="left" width="100" height="auto" src="https://d13yacurqjgara.cloudfront.net/users/78422/screenshots/1790318/letter-f-logo-template.jpg"> 
 > This project was made under Software Engineering Course. We aim to help organizing and managing talks.
 
+
 # Product Vision
 
 ## Motivation

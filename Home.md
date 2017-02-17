@@ -18,9 +18,9 @@ This system is designed for users responsible for organization and management of
 ## Needs
 
 **FEUP Talks** is an integrated package for event planning. Now you don't have to do things ''the hard way'': 
-* responding to emails
-* transferring data to spreadsheets
-* sending out receipts and chasing the ''techniques'' for help. 
+* Responding to emails
+* Transferring data to spreadsheets
+* Sending out receipts and chasing the ''techniques'' for help. 
 There is no danger of information ‘slipping between the cracks’ which means less mistakes and a better experience for everyone. Our system solves the problems that organizers always face managing such events.
 
 ## Product Description

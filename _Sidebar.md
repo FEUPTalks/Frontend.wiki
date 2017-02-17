@@ -1,4 +1,4 @@
-* [Details about the project](https://github.com/FEUPTalks/Frontend/wiki)
+* [Details about the project](https://github.com/FEUPTalks/Frontend/wiki/)
  * [Product vision](https://github.com/FEUPTalks/Frontend/wiki#product-vision)
  * [Technologies](https://github.com/FEUPTalks/Frontend/wiki/Technologies)
  * [Set up](https://github.com/FEUPTalks/Frontend/wiki/Setting-up-the-Project)

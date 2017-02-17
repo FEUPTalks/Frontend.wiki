@@ -7,7 +7,7 @@
 * **Attendee**: Registers in the avaiable talks (and Coffee Break)
 * **Moderator**: Moderates the talks
 
-# Requirements
+# Initial Requirements Overview
 
 * Register the talk through a form
 * Create a own wiki/website or bio for the talk

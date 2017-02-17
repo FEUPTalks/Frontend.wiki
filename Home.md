@@ -14,21 +14,21 @@ This system is designed for users responsible for organization and management of
 
 ## Needs
 
-"FEUP Talks" is an integrated package for event planning. Now you don't have to do things ''the hard way'': responding to emails, transferring data to spreadsheets, sending out receipts and chasing the ''techniques'' for help. There is no danger of information ‘slipping between the cracks’ which means less mistakes and a better experience for everyone. Our system solves the problems that organizers always face managing such events.
+**FEUP Talks** is an integrated package for event planning. Now you don't have to do things ''the hard way'': responding to emails, transferring data to spreadsheets, sending out receipts and chasing the ''techniques'' for help. There is no danger of information ‘slipping between the cracks’ which means less mistakes and a better experience for everyone. Our system solves the problems that organizers always face managing such events.
 
 ## Product Description
 
-"FEUP Talks" is a system that helps organizing and managing events. It includes a website for event overview and submits. An admin dashboard is later used to control and approve such events. The system supports various functionalities, such as:
+**FEUP Talks** is a system that helps organizing and managing events. It includes a website for event overview and submits. An admin dashboard is later used to control and approve such events. The system supports various functionalities, such as:
 
-Register the talk through a form;
-Create a own wiki/website or bio for the talk;
-Allow attendees register for a talk and other events (e.g., coffee breaks);
-Validate registrations, limit the number of sign ups for the events;
-Send notifications through a mail list.
+* Register the talk through a form;
+* Create a own wiki/website or bio for the talk;
+* Allow attendees register for a talk and other events (e.g., coffee breaks);
+* Validate registrations, limit the number of sign ups for the events;
+* Send notifications through a mail list.
 
 ## Business Goals
 
-"FEUP Talks" is a unique system that helps organizing and managing events. It provides an integrated solution that takes care of several aspects of event organization, such as registration, scheduling, communication. In this way, the system allows event organizers run their events smoothly, while saving time and energy, and making events more enjoyable for both organizers and attendees.
+**FEUP Talks** is a unique system that helps organizing and managing events. It provides an integrated solution that takes care of several aspects of event organization, such as registration, scheduling, communication. In this way, the system allows event organizers run their events smoothly, while saving time and energy, and making events more enjoyable for both organizers and attendees.
 
 ## Development flow
 
@@ -36,13 +36,20 @@ GitFlow is a branching model for Git, created by Vincent Driessen. It is very we
 
 ![](https://camo.githubusercontent.com/7facaa7091f3550c7fcaac0bebc2fee1fe9489a4/68747470733a2f2f6e616d6574686174746563682e66696c65732e776f726470726573732e636f6d2f323031342f31312f6769742d666c6f772d757064617465642e706e67)
 
-How It Works:
+### How It Works:
 
-New development (new features, non-emergency bug fixes) are built in feature branches;
-Feature branches are branched off of the develop branch, and finished features and fixes are merged back into the develop branch when they’re ready for release;
-When it is time to make a release, a release branch is created off of develop;
-The code in the release branch is deployed onto a suitable test environment, tested, and any problems are fixed directly in the release branch. This deploy -> test -> fix -> redeploy -> retest cycle continues until you’re happy that the release is good enough to release to customers;
-When the release is finished, the release branch is merged into master and into develop too, to make sure that any changes made in the release branch aren’t accidentally lost by new development;
-The master branch tracks released code only. The only commits to master are merges from release branches and hotfix branches.
-Hotfix branches are used to create emergency fixes;
-They are branched directly from a tagged release in the master branch, and when finished are merged back into both master and develop to make sure that the hotfix isn’t accidentally lost when the next regular release occurs.
+#### Development
+* New development (new features, non-emergency bug fixes) are built in feature branches;
+* Feature branches are branched off of the develop branch, and finished features and fixes are merged back into the develop branch when they’re ready for release;
+
+#### Release
+* When it is time to make a release, a release branch is created off of develop;
+* The code in the release branch is deployed onto a suitable test environment, tested, and any problems are fixed directly in the release branch. 
+This `deploy -> test -> fix -> redeploy -> retest cycle` continues until you’re happy that the release is good enough to release to customers;
+
+#### Deployment
+* When the release is finished, the release branch is merged into master and into develop too, to make sure that any changes made in the release branch aren’t accidentally lost by new development;
+* The master branch tracks released code only. The only commits to master are merges from release branches and hotfix branches.
+* Hotfix branches are used to create emergency fixes;
+* They are branched directly from a tagged release in the master branch, and when finished are merged back into both master and develop to make sure that the hotfix isn’t accidentally lost when the next regular release occurs.
+> NOTE: We are currently **not** using hotfix and release branches. However, for this example, we should consider both master and release branches play the same role.

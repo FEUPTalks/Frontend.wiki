@@ -7,7 +7,7 @@ This project was made under Software Engineering Course. We aim to help organizi
 
 ### Product Description
 
-> FEUP Talks is a system that helps organizing and managing events. It includes a website for event overview and submits. An admin dashboard is later used to control and approve such events. The system supports various functionalities, such as:
+`FEUP Talks` is a system that helps organizing and managing events. It includes a website for event overview and submits. An admin dashboard is later used to control and approve such events. The system supports various functionalities, such as:
 -	Register the talk through a form;
 -	Create a own wiki/website or bio for the talk;
 -	Allow attendees register for a talk and other events (e.g., coffee breaks);
@@ -25,7 +25,7 @@ This system is designed for users responsible for organization and management of
 
 ### Needs
 
-"FEUP Talks" is an integrated package for event planning. Now you don't have to do things ''the hard way'': responding to emails, transferring data to spreadsheets, sending out receipts and chasing the ''techniques'' for help. There is no danger of information ‘slipping between the cracks’ which means less mistakes and a better experience for everyone. Our system solves the problems that organizers always face managing such events.
+`FEUP Talks` is an integrated package for event planning. Now you don't have to do things ''the hard way'': responding to emails, transferring data to spreadsheets, sending out receipts and chasing the ''techniques'' for help. There is no danger of information ‘slipping between the cracks’ which means less mistakes and a better experience for everyone. Our system solves the problems that organizers always face managing such events.
 
 ### Technology
 

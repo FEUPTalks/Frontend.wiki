@@ -38,20 +38,18 @@ There is no danger of information ‘slipping between the cracks’ which means 
 
 GitFlow is a branching model for Git, created by Vincent Driessen. It is very well suited to collaboration and scaling the development team. One of the great things about GitFlow is that it makes parallel development very easy, by isolating new development from finished work.
 
-![](https://camo.githubusercontent.com/7facaa7091f3550c7fcaac0bebc2fee1fe9489a4/68747470733a2f2f6e616d6574686174746563682e66696c65732e776f726470726573732e636f6d2f323031342f31312f6769742d666c6f772d757064617465642e706e67)
+<img src="https://camo.githubusercontent.com/7facaa7091f3550c7fcaac0bebc2fee1fe9489a4/68747470733a2f2f6e616d6574686174746563682e66696c65732e776f726470726573732e636f6d2f323031342f31312f6769742d666c6f772d757064617465642e706e67" width="50%" height="auto" >
 
-### How It Works:
-
-#### Development
+### Development
 * New development (new features, non-emergency bug fixes) are built in feature branches;
 * Feature branches are branched off of the develop branch, and finished features and fixes are merged back into the develop branch when they’re ready for release;
 
-#### Release
+### Release
 * When it is time to make a release, a release branch is created off of develop;
 * The code in the release branch is deployed onto a suitable test environment, tested, and any problems are fixed directly in the release branch. 
 This `deploy -> test -> fix -> redeploy -> retest cycle` continues until you’re happy that the release is good enough to release to customers;
 
-#### Deployment
+### Deployment
 * When the release is finished, the release branch is merged into master and into develop too, to make sure that any changes made in the release branch aren’t accidentally lost by new development;
 * The master branch tracks released code only. The only commits to master are merges from release branches and hotfix branches.
 * Hotfix branches are used to create emergency fixes;

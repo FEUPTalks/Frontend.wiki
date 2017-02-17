@@ -12,7 +12,6 @@
 * Register the talk through a form
 * Create a own wiki/website or bio for the talk
 * Send notifications through a mail list
-* Limit the sign ups for the coffee break (budget overflow?)
 * User Roles
 * Validate registrations by having fe.up.pt email (and maybe captcha)
 * Registration: Name, Mail, Filiation, checkbox: goes to lunch - disables when reaching max-amount (can even show how much slots are left)
@@ -21,12 +20,15 @@
 
 # User Stories
 
-1. [I, as a proponent, want to be able to submit a talk proposition.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT1.md)
-  1. [ I, as a proponent, want to be able to edit a talk, in order to complete the talk.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT5.md)
-2. [ I, as a system administrator, want to be able to reject a talk proposition.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT2.md)
-3. [ I, as a system administrator, want to able to accept a talk proposition.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT3.md)
-  1. [ I, as a system administrator, want to be able to leave the talk on hold, so that the proponent edits it.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT4.md)
-  2. [ I, as system administrator, want to be able to edit a talk, in order to complete it.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT6.md)
+| Identification  | Description | Details |
+| --------------- | --------------- | --------------- |
+| [#132310931](https://www.pivotaltracker.com/story/show/132310931) | I, as a proponent, want to be able to submit a talk proposition | [Link](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT1.md)
+| [#132311011](https://www.pivotaltracker.com/story/show/132311011) | I, as a proponent, want to be able to edit a talk, in order to complete the talk | [Link](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT5.md)
+| [#132311105](https://www.pivotaltracker.com/story/show/132311105) | I, as a system administrator, want to be able to reject a talk proposition | [Link](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT2.md)
+| [#132310949](https://www.pivotaltracker.com/story/show/132310949) | I, as a system administrator, want to able to accept a talk proposition | [Link](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT3.md)
+| [#132310967](https://www.pivotaltracker.com/story/show/132310967) | I, as a system administrator, want to be able to leave the talk on hold, so that the proponent edits it | [Link](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT4.md)
+| [#132311029](https://www.pivotaltracker.com/story/show/132311029) | I, as system administrator, want to be able to edit a talk, in order to complete it | [Link](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT6.md)
+
 4. [ I, as system administrator, want to be able to publish a talk.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT8.md)
 5. [ I, as an employee, want to be able to choose the room for the talk, in order to complete the talk.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT7.md)<br/>
 6. [ I, as employee, want to be able to manage the coffee-break session.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT18.md)

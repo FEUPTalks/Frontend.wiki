@@ -38,7 +38,7 @@ There is no danger of information ‘slipping between the cracks’ which means 
 
 GitFlow is a branching model for Git, created by Vincent Driessen. It is very well suited to collaboration and scaling the development team. One of the great things about GitFlow is that it makes parallel development very easy, by isolating new development from finished work.
 
-<img src="https://camo.githubusercontent.com/7facaa7091f3550c7fcaac0bebc2fee1fe9489a4/68747470733a2f2f6e616d6574686174746563682e66696c65732e776f726470726573732e636f6d2f323031342f31312f6769742d666c6f772d757064617465642e706e67" width="50%" height="auto" >
+<img src="https://camo.githubusercontent.com/7facaa7091f3550c7fcaac0bebc2fee1fe9489a4/68747470733a2f2f6e616d6574686174746563682e66696c65732e776f726470726573732e636f6d2f323031342f31312f6769742d666c6f772d757064617465642e706e67" align="center" width="50%" height="auto" >
 
 ### Development
 * New development (new features, non-emergency bug fixes) are built in feature branches;

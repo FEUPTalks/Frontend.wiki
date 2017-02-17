@@ -19,18 +19,6 @@
 * Confirm with email each time they want to make an account change (Change queue or key - confirmed by email: LINK)
  * Users access a link that activates an API request and confirms a request in cache. The link will have to expire eventually.
 
-# States
-![state-machine](http://image.prntscr.com/image/25a6318d03384d81a4daa796d0c9b3b0.png)
-
-# Frontend Package Diagram
-<img src="https://github.com/FEUPTalks/Frontend/blob/master/prototype/imagens/Packge_Diagram.png" alt="Drawing" width="580px"/><br/>
-
-# Backend Package Diagram
-<img src="https://github.com/FEUPTalks/Frontend/blob/master/prototype/imagens/Backend Package Diagram.png" alt="Drawing" width="580px"/><br/>
-
-# Class Diagram
-<img src="https://github.com/FEUPTalks/Frontend/blob/master/prototype/imagens/Class Diagram.png" alt="Drawing" width="580px"/><br/>
-
 # User Stories
 
 1. [I, as a proponent, want to be able to submit a talk proposition.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT1.md)

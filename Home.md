@@ -6,7 +6,7 @@
 
 ## Motivation
 
-<img align="right" width="300px" height="auto" src="http://leadershipmanagement.com.au/wp-content/uploads/2015/11/Motivate-and-Dominate-5-motivation-strategies-to-increase-productivity.png">
+<img align="right" width="250px" height="auto" src="http://leadershipmanagement.com.au/wp-content/uploads/2015/11/Motivate-and-Dominate-5-motivation-strategies-to-increase-productivity.png">
 Conferences, meetings and other talks are all about people and for people. People getting together, talking, sharing and learning from each other. The best meetings are those where we leave feeling motivated, uplifted, inspired, educated and connected. Behind every meeting is an event organizer working hard to bring many tasks to completion simultaneously. Event organizers are excellent multi-taskers and our function is to make their job easier with a system that will support them, as well as all the attendees.
 
 ## Target customers and users

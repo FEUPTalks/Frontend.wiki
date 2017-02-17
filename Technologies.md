@@ -1,7 +1,7 @@
 The technologies chosen to develop this product are:
 
 # Angular 2
-<img align="right" src="http://www.itsolutionss.com.br/wp/wp-content/uploads/2016/08/Curso-Angular.png">
+<img align="right" width="100" height="100" src="http://www.itsolutionss.com.br/wp/wp-content/uploads/2016/08/Curso-Angular.png">
 Angular turns your templates into code that's highly optimized for today's JavaScript virtual machines giving you all the benefits of hand-written code with the productivity of a framework. Serve the first view of your application on node.js, .NET, PHP and other servers for near-instant rendering in just HTML and CSS. Also paves the way for sites that optimize for SEO. We like dynamic content, so we chose this!
 
 <strong>Go</strong>

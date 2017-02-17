@@ -1,6 +1,4 @@
-## 3. Product Specification, Requirement Eliciting and User Stories
-
-### 3.1. Actors
+# Actors
 
 * **Proponent**: Proposes the talk
 * **Administrator**: Approves the talk
@@ -9,7 +7,7 @@
 * **Attendee**: Registers in the avaiable talks (and Coffee Break)
 * **Moderator**: Moderates the talks
 
-### 3.2. Requirements
+# Requirements
 
 * Register the talk through a form
 * Create a own wiki/website or bio for the talk
@@ -21,19 +19,19 @@
 * Confirm with email each time they want to make an account change (Change queue or key - confirmed by email: LINK)
  * Users access a link that activates an API request and confirms a request in cache. The link will have to expire eventually.
 
-### 3.3. States
+# States
 ![state-machine](http://image.prntscr.com/image/25a6318d03384d81a4daa796d0c9b3b0.png)
 
-### 3.4. Frontend Package Diagram
+# Frontend Package Diagram
 <img src="https://github.com/FEUPTalks/Frontend/blob/master/prototype/imagens/Packge_Diagram.png" alt="Drawing" width="580px"/><br/>
 
-### 3.5. Backend Package Diagram
+# Backend Package Diagram
 <img src="https://github.com/FEUPTalks/Frontend/blob/master/prototype/imagens/Backend Package Diagram.png" alt="Drawing" width="580px"/><br/>
 
-### 3.6 Class Diagram
+# Class Diagram
 <img src="https://github.com/FEUPTalks/Frontend/blob/master/prototype/imagens/Class Diagram.png" alt="Drawing" width="580px"/><br/>
 
-### 3.7. User Stories
+# User Stories
 
 1. [I, as a proponent, want to be able to submit a talk proposition.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT1.md)
   1. [ I, as a proponent, want to be able to edit a talk, in order to complete the talk.](https://github.com/RAyres23/LESTeamB/blob/master/acceptanceTests/AT5.md)

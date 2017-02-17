@@ -2,6 +2,7 @@
 * [Technologies](https://github.com/FEUPTalks/Frontend/wiki/Technologies)
 * [Set up](https://github.com/FEUPTalks/Frontend/wiki/Setting-up-the-Project)
 * [Product specification](https://github.com/FEUPTalks/Frontend/wiki/Product-Specification)
+ * [User Stories](https://github.com/FEUPTalks/Frontend/wiki/Product-Specification#user-stories)
 * [Diagrams](https://github.com/FEUPTalks/Frontend/wiki/Diagrams)
   * [State Machine Diagram](https://github.com/FEUPTalks/Frontend/wiki/Diagrams#state-machine-diagram)
   * [Package Diagram (Frontend)](https://github.com/FEUPTalks/Frontend/wiki/Diagrams#package-diagram-frontend)

@@ -1,4 +1,3 @@
-# Wiki
 [![Codacy Badge](https://api.codacy.com/project/badge/Grade/8a108820e266473e9a07f12c550b43c5)](https://www.codacy.com/app/pedroob221/Frontend?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=FEUPTalks/Frontend&amp;utm_campaign=Badge_Grade)
 
 This project was made under Software Engineering Course. We aim to help organizing and managing talks.

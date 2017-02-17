@@ -3,9 +3,9 @@
 
 This project was made under Software Engineering Course. We aim to help organizing and managing talks.
 
-## 1. Product Vision
+## Product Vision
 
-### 1.1. Product Description
+### Product Description
 
 "FEUP Talks" is a system that helps organizing and managing events. It includes a website for event overview and submits. An admin dashboard is later used to control and approve such events. The system supports various functionalities, such as:
 -	Register the talk through a form;
@@ -14,20 +14,20 @@ This project was made under Software Engineering Course. We aim to help organizi
 -	Validate registrations, limit the number of sign ups for the events;
 -	Send notifications through a mail list.
 
-### 1.2. Motivation
+### Motivation
 
 Conferences, meetings and other talks are all about people and for people. People getting together, talking, sharing and learning from each other. The best meetings are those where we leave feeling motivated, uplifted, inspired, educated and connected.
 Behind every meeting is an event organizer working hard to bring many tasks to completion simultaneously. Event organizers are excellent multi-taskers and our function is to make their job easier with a system that will support them, as well as all the attendees.
 
-### 1.3. Target customers and users
+### Target customers and users
 
 This system is designed for users responsible for organization and management of talks, meetings and other educational events.
 
-### 1.4. Additional Needs
+### Additional Needs
 
 "FEUP Talks" is an integrated package for event planning. Now you don't have to do things ''the hard way'': responding to emails, transferring data to spreadsheets, sending out receipts and chasing the ''techniques'' for help. There is no danger of information ‘slipping between the cracks’ which means less mistakes and a better experience for everyone. Our system solves the problems that organizers always face managing such events.
 
-### 1.5. Technology
+### Technology
 
 The technologies chosen to develop this product are:
 
@@ -52,11 +52,11 @@ SQL is the most popular language for adding, accessing and managing content in a
 <strong>Protractor</strong>
 <p>It is our end-to-end test framework that is usually used for AngularJS applications. Protractor runs tests against our application running in a real browser, interacting with it as a user would.</p>
 
-### 1.6. Business Goals
+### Business Goals
 
 "FEUP Talks" is a unique system that helps organizing and managing events. It provides an integrated solution that takes care of several aspects of event organization, such as registration, scheduling, communication. In this way, the system allows event organizers run their events smoothly, while saving time and energy, and making events more enjoyable for both organizers and attendees.
 
-### 1.7. Development flow
+### Development flow
 
 GitFlow is a branching model for Git, created by Vincent Driessen. It is very well suited to collaboration and scaling the development team. One of the great things about GitFlow is that it makes parallel development very easy, by isolating new development from finished work. 
 

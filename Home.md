@@ -1,8 +1,10 @@
 ![https://api.codacy.com/project/badge/Grade/8a108820e266473e9a07f12c550b43c5](https://camo.githubusercontent.com/ad9ece9a3fdacb4406c3e93b20d88d70875ee5a4/68747470733a2f2f6170692e636f646163792e636f6d2f70726f6a6563742f62616467652f47726164652f3861313038383230653236363437336539613037663132633535306234336335)
 
 <img align="left" width="100" height="auto" src="https://d13yacurqjgara.cloudfront.net/users/78422/screenshots/1790318/letter-f-logo-template.jpg"> 
-> This project was made under Software Engineering Course. We aim to help organizing and managing talks.
+This project was made under Software Engineering Course. We aim to help organizing and managing talks.
 
+<br/>
+<br/>
 <br/>
 
 ## Motivation

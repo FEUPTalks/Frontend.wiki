@@ -4,7 +4,6 @@
 > This project was made under Software Engineering Course. We aim to help organizing and managing talks.
 
 <br/>
-# Product Vision
 
 ## Motivation
 
